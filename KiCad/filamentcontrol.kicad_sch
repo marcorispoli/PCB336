@@ -21032,7 +21032,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2K"
+		(property "Value" "12K"
 			(at 64.77 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)

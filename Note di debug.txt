@@ -1,2 +1,9 @@
 Modificare resistenza R7 e R10 su PCB219:
 passare da 2k7 a 1K35.
+
+// Correzioni su scheda
+R48 = 100K (no 10K)
+R49 = 33K no (100K)
+R26 = 12K (no 2K)
+
+
